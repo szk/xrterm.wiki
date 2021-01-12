@@ -4,6 +4,7 @@
 Terminal Emulator for xR environment.
 
 # License
+MIT License (MIT)
 
 # Similar Project
 ## Coding in xR environment
@@ -18,5 +19,13 @@ Terminal Emulator for xR environment.
 * [PacketVR](https://jameshagerman.itch.io/packetvr): [James Hagerman](https://itch.io/profile/jameshagerman)
 * [Terminal for Android VR](https://play.google.com/store/apps/details?id=vrterm.com.vrterminal): [Taylor Lloyd](http://taylorlloyd.ca/)
 
+## Command Line Interface on Javascript
+* [ShellJS](https://github.com/shelljs/shelljs): [ShellJS](https://documentup.com/shelljs/shelljs)
+* [bash-emulator](https://github.com/trybash/bash-emulator): [TryBash](http://trybash.github.io/)
+
+## Text Editor on Javascript and Canvas environment
+* [ACE (Ajax.org Cloud9 Editor)](https://github.com/ajaxorg/ace): [ACE Editor](https://ace.c9.io/)
+* [Textor](https://github.com/lutzroeder/textor): [Lutz Roeder](https://www.lutzroeder.com/)
+* [Monaco Editor](https://microsoft.github.io/monaco-editor/index.html): [Microsoft](https://github.com/Microsoft/monaco-editor)
 ## xR workspace
 Much more
