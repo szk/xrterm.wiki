@@ -12,6 +12,7 @@ MIT License (MIT)
 * [CodeChisel3D](https://github.com/cdglabs/CodeChisel3D): [CDG Labs](https://github.com/cdglabs)
 * [A-Frame editor](https://github.com/wakufactory/afe): [@wakufactory](https://twitter.com/wakufactory)
 * [A-Frame Playground](https://github.com/dirkk0/aframe-playground): [Dirk Krause](https://about.me/dirk.krause)
+* [three-vr](https://gitlab.com/daveseidman/three-vr): [Dave Seidman](https://twitter.com/daveseidman)
 
 ## Terminal in xR environment
 * [aframe-xterm-component](https://github.com/RangerMauve/aframe-xterm-component): [RangerMauve](https://github.com/RangerMauve)
