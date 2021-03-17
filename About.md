@@ -29,5 +29,6 @@ MIT License (MIT)
 * [ACE (Ajax.org Cloud9 Editor)](https://github.com/ajaxorg/ace): [ACE Editor](https://ace.c9.io/)
 * [Textor](https://github.com/lutzroeder/textor): [Lutz Roeder](https://www.lutzroeder.com/)
 * [Monaco Editor](https://microsoft.github.io/monaco-editor/index.html): [Microsoft](https://github.com/Microsoft/monaco-editor)
+* [Primrose](https://www.primrosevr.com/): [Sean T. McBeth](https://www.seanmcbeth.com/)
 ## xR workspace
 Much more
