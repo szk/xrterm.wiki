@@ -14,6 +14,7 @@ MIT License (MIT)
 * [A-Frame Playground](https://github.com/dirkk0/aframe-playground): [Dirk Krause](https://about.me/dirk.krause)
 * [three-vr](https://gitlab.com/daveseidman/three-vr): [Dave Seidman](https://twitter.com/daveseidman)
 * [RiftSketch](https://github.com/brianpeiris/RiftSketch) : [Brian Peiris](https://brian.peiris.io/)
+* [Makepad](https://makepad.dev/) : [makepad](https://github.com/makepad/makepad)
 
 ## Terminal in xR environment
 * [aframe-xterm-component](https://github.com/RangerMauve/aframe-xterm-component): [RangerMauve](https://github.com/RangerMauve)
