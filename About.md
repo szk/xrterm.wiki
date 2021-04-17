@@ -6,7 +6,7 @@ Terminal Emulator for xR environment.
 # License
 MIT License (MIT)
 
-# Similar Project
+# Reference
 ## Coding in xR environment
 * [XR Code](https://xrcode.glitch.me/): [@mrdoob](https://twitter.com/mrdoob/)
 * [CodeChisel3D](https://github.com/cdglabs/CodeChisel3D): [CDG Labs](https://github.com/cdglabs)
@@ -32,5 +32,9 @@ MIT License (MIT)
 * [Textor](https://github.com/lutzroeder/textor): [Lutz Roeder](https://www.lutzroeder.com/)
 * [Monaco Editor](https://microsoft.github.io/monaco-editor/index.html): [Microsoft](https://github.com/Microsoft/monaco-editor)
 * [Primrose](https://www.primrosevr.com/): [Sean T. McBeth](https://www.seanmcbeth.com/)
+
 ## xR workspace
 Much more
+
+## Potential superiority of xR workspace
+* [Fundamentals of Optimal Code Style](https://optimal-codestyle.github.io/): Aleksandr Skobelev
